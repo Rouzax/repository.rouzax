@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<addon id="service.chapternotify" name="Chapter Notify" version="0.8.0" provider-name="Rouzax">
+<addon id="service.chapternotify" name="Chapter Notify" version="0.8.1" provider-name="Rouzax">
   <requires>
     <import addon="xbmc.python" version="3.0.1"/>
   </requires>
@@ -13,8 +13,13 @@
     <language></language>
     <platform>all</platform>
     <license>GPL-3.0-only</license>
+    <forum>https://forum.kodi.tv/showthread.php?tid=385354</forum>
     <source>https://github.com/Rouzax/service.chapternotify</source>
-    <news>v0.8.0 (2026-12-07)
+    <news>v0.8.1 (2026-12-11)
+- Fixed Kodi crashing when a video's file name or chapter names contain an invalid character; such characters now show as a placeholder symbol in the overlay
+- The overlay's own images can no longer be replaced by a skin that uses the same file names
+
+v0.8.0 (2026-12-07)
 - The overlay now uses fonts from your skin, so the track, artist and label lines keep three distinct sizes on skins such as Arctic Zephyr Mod and Martian
 - Fixed the overlay's coloured border and background briefly disappearing when Kodi refreshed the screen behind it, for example during a library update
 
@@ -26,34 +31,6 @@ v0.7.3 (2026-05-19)
 - Fixed CrateDig tag detection failing on mkvmerge-produced files where the Chapters element is inline in the file header instead of referenced by the SeekHead
 - Added secondary SeekHead chain following so all MKV layouts are supported
 - Fixed TagChapterUID element ID (was incorrectly using TagTrackUID), enabling proper UID-based chapter matching alongside the existing title-based fallback
-
-v0.7.2 (2026-04-15)
-- Fixed festival set overlays not showing the full Artist / Track / Label layout for CrateDig MKV files
-- Overlay now reads track info from the MKV Tags section directly, which is where CrateDig stores it
-- Title-based matching ensures tags are found even when chapter UIDs do not link correctly
-- Accent separator line now stays visible in floating text mode
-- Opacity setting is now clamped to a valid range
-
-v0.7.1 (2026-04-14)
-- Fixed festival set overlays showing only the raw track title instead of the full Artist / Track / Label layout
-- Chapter Notify now reads chapter names directly from the MKV file, picking the English-language display string that CrateDig embeds alongside the plain title entry
-
-v0.7.0 (2026-04-09)
-- Added "Show record label" setting so the overlay can hide the record label line on demand
-- Overlay now picks panel height to match its content: 3-line, 2-line, or single-line
-- Raw chapters that do not match the "Artist - Track [Label]" format render as a clean centered single line instead of an awkward partial 3-line box
-- Fixed the historical reversed labeling: the top row in the overlay now correctly says "Track:" (was internally swapped in v0.5.0 through v0.6.0)
-
-v0.6.0 (2026-04-08)
-- Added Manual and Both trigger modes - the chapter overlay can now be summoned on demand by pressing a configurable key during playback
-- Added Trigger settings group with Mode, Trigger key (free-form text input), and Remove keymap binding action
-- Manual trigger bypasses the library path filter, so chapter info can be summoned on any media that has chapters
-- Each press of the trigger key always shows or replaces the overlay for visible feedback. To dismiss manually, press any other key
-- Default trigger_mode is Auto so existing v0.5.1 behavior is preserved on upgrade
-
-v0.5.1 (2026-04-07)
-- Fixed text descenders overlapping the accent separator line
-- Improved vertical spacing between all text lines
     </news>
     <assets>
       <icon>icon.png</icon>
