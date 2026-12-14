@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addon id="script.eucert.fixer"
        name="EU Certification Fixer"
-       version="0.3.5"
+       version="0.3.6"
        provider-name="Rouzax">
     <requires>
         <import addon="xbmc.python" version="3.0.1" />
@@ -23,11 +23,9 @@
         <license>MIT</license>
         <website>https://rouzax.github.io/script.eucert.fixer/</website>
         <source>https://github.com/Rouzax/script.eucert.fixer</source>
-        <news>v0.3.5 (2026-06-05)
-~ Fixed kijkwijzer scraper being blocked on some systems
-~ Scraper canaries now disable broken scrapers for the scan cycle
-~ Fixed BBFC canary matching the wrong entry for Interstellar
-~ Manual scan now runs canary checks before scanning</news>
+        <lifecyclestate type="deprecated" lang="en_GB">Replaced by MetaMender, which fills in the same age ratings and keeps the rest of your library up to date. Install MetaMender from the Kodi add-on repository, then disable this add-on.</lifecyclestate>
+        <news>v0.3.6 (2026-12-14)
+- Replaced by MetaMender: install it from the Kodi add-on repository. This add-on gets no new features.</news>
         <assets>
             <icon>icon.png</icon>
         </assets>
