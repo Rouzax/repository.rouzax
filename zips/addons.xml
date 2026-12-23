@@ -131,7 +131,7 @@ v1.11.0 (2026-11-07)
       </assets>
     </extension>
   </addon>
-  <addon id="script.metamender" name="MetaMender" version="1.5.0" provider-name="Rouzax">
+  <addon id="script.metamender" name="MetaMender" version="1.5.1" provider-name="Rouzax">
     <requires>
       <import addon="xbmc.python" version="3.0.1" />
       <import addon="script.module.requests" version="2.28.0" />
@@ -167,7 +167,11 @@ v1.11.0 (2026-11-07)
       <website>https://rouzax.github.io/script.metamender/</website>
       <source>https://github.com/Rouzax/script.metamender</source>
       <forum>https://forum.kodi.tv/showthread.php?tid=389809</forum>
-      <news>v1.5.0 (2026-12-23)
+      <news>v1.5.1 (2026-12-23)
+- Network share user names and passwords no longer show up in logs for videos inside rar or zip archives or in sources with several folders
+- A library at the root of a share no longer shows its user name and password in its name
+
+v1.5.0 (2026-12-23)
 - Shows that are still airing keep getting their scores updated while new episodes come out
 - A show counts as new again when a new season starts: its age comes from the newest episode in your library
 - Scores get their last check when a movie or episode turns a year old, as the settings promise
