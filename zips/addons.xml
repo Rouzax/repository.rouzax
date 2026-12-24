@@ -263,7 +263,7 @@ v0.8.0 (2026-12-07)
       </assets>
     </extension>
   </addon>
-  <addon id="service.crosswatch" name="CrossWatch for Kodi" version="1.4.0" provider-name="Rouzax">
+  <addon id="service.crosswatch" name="CrossWatch for Kodi" version="1.4.1" provider-name="Rouzax">
     <requires>
       <import addon="xbmc.python" version="3.0.1" />
     </requires>
@@ -277,7 +277,11 @@ v0.8.0 (2026-12-07)
       <forum>https://forum.kodi.tv/showthread.php?tid=389119</forum>
       <source>https://github.com/crosswatch-app/kodi-addon</source>
       <website>https://crosswatch-app.github.io/kodi-addon/</website>
-      <news>v1.4.0 (2026-12-24)
+      <news>v1.4.1 (2026-12-24)
+- Fixed: an episode played by another add-on could be reported as the wrong show after a video that failed to start.
+- Fixed: "Failing for an hour" could appear because of a viewer who was removed from sync in CrossWatch.
+
+v1.4.0 (2026-12-24)
 - New: episodes played by another add-on are sent with the show's ids when that add-on provides them, so more services recognise them.
 - New: the who-watched answer can be remembered for those shows.
 - Fixed: a film or episode from another add-on could be ignored when you had played it before.
@@ -291,12 +295,7 @@ v1.3.3 (2026-12-23)
 v1.3.2 (2026-12-23)
 - Fixed: part of a password typed into the CrossWatch address could still end up in Kodi's log.
 - Fixed: pairing with an address ending in "#" stopped with an error.
-- Fixed: "Failing for an hour" did not appear after CrossWatch refused this Kodi, once something had been played.
-
-v1.3.1 (2026-12-23)
-- Fixed: a password typed into the CrossWatch address could end up in Kodi's log.
-- Fixed: "Failing for an hour" could appear after a single failure before a long film, or after library sync was stopped.
-- Fixed: an address with a stray "[" in manual setup ended with an error instead of a message.</news>
+- Fixed: "Failing for an hour" did not appear after CrossWatch refused this Kodi, once something had been played.</news>
       <assets>
         <icon>icon.png</icon>
         <fanart>fanart.jpg</fanart>
