@@ -222,7 +222,7 @@ v1.3.4 (2026-12-02)
       </assets>
     </extension>
   </addon>
-  <addon id="service.chapternotify" name="Chapter Notify" version="0.9.3" provider-name="Rouzax">
+  <addon id="service.chapternotify" name="Chapter Notify" version="0.9.4" provider-name="Rouzax">
     <requires>
       <import addon="xbmc.python" version="3.0.1" />
     </requires>
@@ -232,12 +232,20 @@ v1.3.4 (2026-12-02)
     </extension>
     <extension point="xbmc.addon.metadata">
       <summary lang="en_GB">Shows the name of each new chapter on screen while you watch</summary>
-      <description lang="en_GB">When a new chapter starts, Chapter Notify shows its name over the video for a few seconds. Your remote keeps working while it is there. It works with every video that has chapters: movies, concerts, DJ sets, Blu-rays and DVDs. In a concert or set with chapters such as Artist - Track [Label] you see the track, the artist and the record label; a chapter without a name shows its number. Choose the folders it works in, one of four colour themes, six positions, and whether it appears by itself or when you press a button. Other add-ons and skins can show the notification in their own style. CrateDigger can add chapters to festival sets.</description>
+      <description lang="en_GB">When a new chapter starts, Chapter Notify shows its name over the video for a few seconds. Your remote keeps working while it is there. It works with every video that has chapters: movies, concerts, DJ sets, Blu-rays and DVDs. In a concert or set with chapters such as Artist - Track [Label] you see the track, the artist and the record label; a chapter without a name shows its number. Choose the folders it works in or all videos, how names are read, one of four colour themes, six positions, whether you see the chapter number, and whether it appears by itself or when you press a button. Other add-ons and skins can show the notification in their own style. CrateDigger can add chapters to festival sets.</description>
       <platform>all</platform>
       <license>GPL-3.0-only</license>
       <forum>https://forum.kodi.tv/showthread.php?tid=385354</forum>
       <source>https://github.com/Rouzax/service.chapternotify</source>
-      <news>v0.9.3 (2026-12-31)
+      <news>v0.9.4 (2026-12-31)
+- Made for movies too: choose per folder whether names are split into artist and track, or stay as they are written
+- New: show the chapter number, such as "6 / 32"
+- New: let notifications appear in all your videos, not only in your folders
+- Chapters named only "Chapter 05" or a time now simply show as "Chapter 5"
+- Add-ons and skins have more freedom in how the notification looks
+- A new icon
+
+v0.9.3 (2026-12-31)
 - New animation style: the notification can now slide in from the left or right side of the screen
 - Styles from add-ons can choose where a slide comes from; if you chose Fade, it still fades
 
@@ -248,14 +256,6 @@ v0.9.1 (2026-12-30)
 - Kodi's log no longer gets the address of your videos from Chapter Notify, because it can hold the password of a network share
 - Fixed a rare crash after leaving the video while a notification was on screen
 - An add-on can only bring a style from its own folders, and nothing is read when you have switched that off
-
-v0.9.0 (2026-12-30)
-- Your remote now keeps working while a notification is on screen: pause, skip or open a menu as usual
-- Because of that, pressing a button no longer closes the notification early; you can shorten its duration in the settings
-- Add-ons and skins can now show the notification in their own style; a new setting keeps add-ons from changing it
-- If you use a button to show the notification, it now only does so during fullscreen video and keeps its normal job elsewhere
-- Chapters without a name, as on Blu-rays and DVDs, now show their number instead of an empty box
-- Fixed Blu-rays in your folders being skipped, and the display duration being ignored in Manual mode
     </news>
       <assets>
         <icon>icon.png</icon>
