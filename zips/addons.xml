@@ -222,7 +222,7 @@ v1.3.4 (2026-12-02)
       </assets>
     </extension>
   </addon>
-  <addon id="service.chapternotify" name="Chapter Notify" version="0.9.5" provider-name="Rouzax">
+  <addon id="service.chapternotify" name="Chapter Notify" version="0.9.6" provider-name="Rouzax">
     <requires>
       <import addon="xbmc.python" version="3.0.1" />
     </requires>
@@ -237,7 +237,11 @@ v1.3.4 (2026-12-02)
       <license>GPL-3.0-only</license>
       <forum>https://forum.kodi.tv/showthread.php?tid=385354</forum>
       <source>https://github.com/Rouzax/service.chapternotify</source>
-      <news>v0.9.5 (2027-01-01)
+      <news>v0.9.6 (2027-01-01)
+- Completes the fix of 0.9.5: some made-up chapter names could still keep Kodi from closing for a while
+- A chapter name with a line break in it is now split into artist and track too
+
+v0.9.5 (2027-01-01)
 - A video with an extremely long chapter name can no longer keep Kodi from closing
 
 v0.9.4 (2026-12-31)
